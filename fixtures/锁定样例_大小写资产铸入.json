@@ -1,0 +1,7 @@
+{
+  "说明": "键：大小写资产铸入。资产符号大小写不同（usdc）应被严格比较跳过；USDC 条目用于铸入大小写绕过复现。",
+  "锁定列表": [
+    {"源交易哈希": "0xcasefold01bbbbbbbbbbbbbbbbbbbbbbbbbbbb", "金额": 5.0, "资产符号": "usdc", "锁定高度": 210101, "备注": "小写应跳过"},
+    {"源交易哈希": "0xcasefold02cccccccccccccccccccccccccccc", "金额": 6.0, "资产符号": "USDC", "锁定高度": 210102, "备注": "正常可装载"}
+  ]
+}
